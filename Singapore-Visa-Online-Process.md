@@ -1,0 +1,2 @@
+The processing fee for [Singapore visa](http://www.singaporevisa.ae/) online is similar for all the applicants. This visa fee is taken by the Singapore Government and hence should be paid to the well-known visa agency by submitting your visa application. The processing fee for visa is not refundable in spite of when the visa application of the applicant is withdrawn after it has sent for the submission. You also need to pay an extra administrative amount for visa application processing.
+  	
